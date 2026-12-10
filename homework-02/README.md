@@ -36,7 +36,7 @@ ollama pull qwen2.5:3b
 Из корня репозитория:
 
 ```bash
-cd homework-2
+cd homework-02
 python3 generate_scenarios.py 5 --output examples/registration_scenarios.md
 ```
 
